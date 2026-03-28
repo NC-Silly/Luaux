@@ -1,0 +1,3 @@
+require(script.parent["luaux-m.luaux"])
+local m = require(script.parent["luaux-m.luaux"])
+m.greet["module arg"]

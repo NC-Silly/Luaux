@@ -1,0 +1,7 @@
+output("Hello, World!")
+
+Codeblock name[tags]
+output(tags)
+end
+
+Script.name["running script"]
